@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "ToonStudio",
+    "slug": "toonstudio",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+    "scheme": "toonstudio",
+    "android": {
+      "package": "com.toonstudio.app",
+      "versionCode": 1,
+      "softwareKeyboardLayoutMode": "pan",
+      "permissions": [
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO",
+        "READ_MEDIA_AUDIO",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "RECORD_AUDIO",
+        "MODIFY_AUDIO_SETTINGS"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 29
+          }
+        }
+      ],
+      "expo-document-picker",
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow ToonStudio to record voiceover for your animation."
+        }
+      ]
+    ]
+  }
+}
