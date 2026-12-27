@@ -20,6 +20,12 @@ import SettingsScreen from './src/screens/SettingsScreen';
 import { useEditorStore } from './src/store/useEditorStore';
 import { getTheme } from './src/theme';
 
+const defaultGlobalErrorHandler = ErrorUtils.getGlobalHandler();
+ErrorUtils.setGlobalHandler((error, isFatal) => {
+  console.error('[ToonStudio] Unhandled JavaScript error', error, { isFatal });
+  defaultGlobalErrorHandler(error, isFatal);
+});
+
 const Stack = createNativeStackNavigator<RootStackParamList>();
 
 /**
